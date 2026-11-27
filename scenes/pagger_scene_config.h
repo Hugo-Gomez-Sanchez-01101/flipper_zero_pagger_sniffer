@@ -1,0 +1,5 @@
+ADD_SCENE(pagger, start, Start)
+ADD_SCENE(pagger, listen, Listen)
+ADD_SCENE(pagger, captured, Captured)
+ADD_SCENE(pagger, pager_menu, PagerMenu)
+ADD_SCENE(pagger, result, Result)

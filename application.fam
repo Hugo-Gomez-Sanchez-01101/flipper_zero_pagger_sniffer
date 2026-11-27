@@ -1,0 +1,18 @@
+App(
+    appid="pagger_sniffer",
+    name="Pagger Sniffer",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="pagger_sniffer_app",
+    requires=[
+        "gui",
+        "storage",
+        "notification",
+        "subghz",
+    ],
+    stack_size=4 * 1024,
+    fap_category="Sub-GHz",
+    fap_author="hugo",
+    fap_version="1.0",
+    fap_description="Escucha, decodifica y genera .sub para buscapersonas Retekess (T119/TD165, TD157, TD174).",
+    fap_icon="pagger_sniffer.png",
+)

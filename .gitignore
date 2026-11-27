@@ -1,0 +1,11 @@
+# Artefactos de compilacion
+dist/
+build/
+*.fap
+*.elf
+
+# Herramientas / IDE
+.vscode/
+.ufbt/
+__pycache__/
+*.pyc
